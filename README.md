@@ -25,7 +25,7 @@ The project is deployed using **Terraform** for Infrastructure-as-Code (IaC).
 
 ##  Architecture Diagram.
 
-![](doc/architecture-diagram.png)
+![](img_bg/architecture-diagram.png)
 ---
 
 ##  Technologies Used
@@ -146,3 +146,4 @@ zip lambda.zip lambda_function.py
 
 ---
 
+# multilingual-document-translation
